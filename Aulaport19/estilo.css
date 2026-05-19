@@ -1,0 +1,10 @@
+﻿body {
+color: black;
+}
+#principal {
+background-color: #cecece;
+}
+.col {
+background-color: green;
+border: #fff solid 2px;
+}
